@@ -1,0 +1,35 @@
+# Python 运行时缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# Django 本地数据与运行时文件
+db.sqlite3
+*.log
+staticfiles/          # collectstatic 生成的目录
+media/                # 用户上传的文件
+
+# 敏感配置（重要！）
+.env
+local_settings.py
+*.pem
+*.key
+
+# 编辑器/IDE
+.idea/
+.vscode/
+*.swp
+
+# 测试与覆盖率
+.coverage
+htmlcov/
+.pytest_cache/
+
+# 操作系统
+.DS_Store
+Thumbs.db
